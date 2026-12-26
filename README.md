@@ -7,12 +7,6 @@
 - EXIF の向きを反映してから縮小し、sRGB に変換し、メタデータを削除する
 - 出力は WebP のみ
 
-| API | 入力 | 出力 |
-| --- | --- | --- |
-| `POST /v1/resize` | S3 | S3 |
-| `POST /v1/render/s3` | S3 | 応答の本文 |
-| `POST /v1/render/body` | リクエストの本文 | 応答の本文 |
-
 ## API
 
 ### `POST /v1/resize`
